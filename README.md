@@ -4,7 +4,7 @@
 [![Post security news to Bluesky](https://github.com/httttmm/sec-news-bot/actions/workflows/post-articles.yml/badge.svg)](https://github.com/httttmm/sec-news-bot/actions/workflows/post-articles.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-セキュリティ関連ニュースを国内外の RSS から集め、英語記事は Claude (Anthropic) で日本語に翻訳して Bluesky に投稿する Bot です。
+セキュリティ関連ニュースを国内外の RSS から集め、Claude (Anthropic) で日本語要約して Bluesky に投稿する Bot です。
 
 外部 cron (cron-job.org) から GitHub Actions の `workflow_dispatch` をトリガーして、JST 9〜23 時の毎時 1 件ずつ投稿します。
 

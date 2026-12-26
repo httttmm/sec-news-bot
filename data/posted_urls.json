@@ -1,6 +1,7 @@
 {
   "version": 1,
   "urls": [
+    "https://www.security-next.com/194269",
     "https://www.security-next.com/194597",
     "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
     "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",

@@ -1,6 +1,7 @@
 {
   "version": 1,
   "urls": [
+    "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
     "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
     "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
     "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
